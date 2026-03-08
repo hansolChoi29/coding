@@ -17,4 +17,4 @@
 4. 리팩토링: `OrderService#checkoutOrder`에 몰린 도메인 로직을 도메인 객체로 이동
 5. 코드 리뷰: `OrderService#bulkShipOrdersParent`의 구현코드 리뷰
 6. 리팩토링(가격/기준정보): `ProductService#applyBulkPriceChange` 개선
-7. 최적화: `PermissionChecker#hasPermission` 개선
+7. 최적화: `PermissionChecker#hasPermission` 개선# coding
